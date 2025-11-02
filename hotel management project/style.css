@@ -1,0 +1,43 @@
+body {
+  background: linear-gradient(to right, #fff8f0, #ffe7cc);
+  font-family: 'Poppins', sans-serif;
+  color: #333;
+}
+
+header {
+  background-color: #5fcad6;
+  color: rgb(0, 0, 0);
+  border-bottom: 5px solid #acc4a9;
+}
+
+.card {
+  border: none;
+  border-radius: 20px;
+  overflow: hidden;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+}
+
+.card img {
+  height: 180px;
+  object-fit: cover;
+}
+
+.btn {
+  border-radius: 20px;
+}
+
+.bill-section {
+  background: #fff;
+  border-radius: 20px;
+}
+
+footer {
+  background-color: #138808;
+  color: white;
+  margin-top: 50px;
+}
